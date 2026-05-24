@@ -1,0 +1,241 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="TinDog - Meet new and interesting dogs nearby. The #1 dog social app. Download for iOS and Android.">
+  <title>TinDog - Meet New & Interesting Dogs Nearby</title>
+  <!-- Bootstrap CSS (使用您原始引用的版本) -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Bootstrap Icons -->
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css">
+  <!-- 自定义样式 -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- 跳过导航 (无障碍) -->
+  <a href="#features" class="visually-hidden-focusable position-absolute top-0 start-0 m-3 btn btn-dark rounded-pill">Skip to main content</a>
+
+  <!-- 主视觉区域 (保留原始渐变) -->
+  <header id="title" class="gradient-background text-white">
+    <div class="container col-xxl-8 px-4 pt-5">
+      <div class="row flex-lg-row-reverse align-items-center g-5 py-5">
+        <div class="col-10 col-sm-8 col-lg-6">
+          <img src="images/iphone.png" class="d-block mx-lg-auto img-fluid floating-phone" alt="TinDog app demo">
+        </div>
+        <div class="col-lg-6">
+          <h1 class="display-5 fw-bold lh-1 mb-3">Meet new and interesting dogs nearby.</h1>
+          <div class="d-grid gap-2 d-md-flex justify-content-md-start">
+            <button type="button" class="btn btn-light btn-lg px-4 me-md-2 rounded-pill pulse-btn">
+              <i class="bi bi-apple me-2"></i>Download
+            </button>
+            <button type="button" class="btn btn-outline-light btn-lg px-4 rounded-pill">
+              <i class="bi bi-google-play me-2"></i>Download
+            </button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <!-- 特色功能区域 -->
+    <section id="features" class="py-5 text-center">
+      <div class="container">
+        <div class="row g-4 py-5 row-cols-1 row-cols-lg-3">
+          <div class="col reveal">
+            <div class="icon-square d-inline-flex align-items-center justify-content-center fs-4 mb-3">
+              <i class="bi bi-check2-circle"></i>
+            </div>
+            <h3>Easy to use.</h3>
+            <p>So easy to use, even your dog could do it.</p>
+          </div>
+          <div class="col reveal reveal-delay-1">
+            <div class="icon-square d-inline-flex align-items-center justify-content-center fs-4 mb-3">
+              <i class="bi bi-cpu-fill"></i>
+            </div>
+            <h3>Elite Clientele.</h3>
+            <p>We have all the dogs, the greatest dogs.</p>
+          </div>
+          <div class="col reveal reveal-delay-2">
+            <div class="icon-square d-inline-flex align-items-center justify-content-center fs-4 mb-3">
+              <i class="bi bi-heart"></i>
+            </div>
+            <h3>Guaranteed to work.</h3>
+            <p>Find the love of your dog's life or your money back.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 评价 & 媒体报道 -->
+    <section id="testimonial" class="bg-body-tertiary text-center py-5">
+      <div class="container py-5 reveal">
+        <h2 class="display-6 fw-normal px-4">"I no longer have to sniff other dogs for love. I've found the hottest Corgi on TinDog. Woof."</h2>
+        <img src="images/dog-img.jpg" class="profile-img rounded-circle my-4" alt="Pebbles the dog">
+        <p class="lead">Pebbles, New York</p>
+      </div>
+
+      <!-- 媒体报道栏 (默认彩色) -->
+      <div class="container py-4 reveal reveal-delay-1">
+        <p class="press-heading">As seen on</p>
+        <div class="press-grid">
+          <div class="press-item"><img src="images/techcrunch.png" alt="TechCrunch"></div>
+          <div class="press-item"><img src="images/mashable.png" alt="Mashable"></div>
+          <div class="press-item"><img src="images/bizinsider.png" alt="Business Insider"></div>
+          <div class="press-item"><img src="images/tnw.png" alt="TNW"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 价格方案 -->
+    <section id="pricing" class="py-5 text-center">
+      <div class="container">
+        <h2 class="display-4 fw-normal reveal">A Plan for Every Dog's Needs</h2>
+        <p class="text-body-secondary reveal">Simple and affordable price plans for you and your dog.</p>
+        <div class="row row-cols-1 row-cols-md-3 mt-4 g-4">
+          <div class="col reveal reveal-delay-1">
+            <div class="card h-100 shadow-sm pricing-card">
+              <div class="card-header"><h4>🐾 Chihuahua</h4></div>
+              <div class="card-body d-flex flex-column">
+                <h1>$0<small class="text-body-secondary fw-light">/mo</small></h1>
+                <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-start mx-auto" style="max-width: 200px;">
+                  <li><i class="bi bi-check2 text-success me-2"></i>5 Matches Per Day</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i>10 Messages Per Day</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i>Unlimited App Usage</li>
+                </ul>
+                <button class="w-100 btn btn-lg btn-outline-dark rounded-pill mt-auto">Sign Up</button>
+              </div>
+            </div>
+          </div>
+          <div class="col reveal reveal-delay-2">
+            <div class="card h-100 shadow-sm pricing-card popular">
+              <div class="card-header text-bg-dark"><h4>⭐ Labrador</h4></div>
+              <div class="card-body d-flex flex-column">
+                <h1>$15<small class="text-body-secondary fw-light">/mo</small></h1>
+                <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-start mx-auto" style="max-width: 200px;">
+                  <li><i class="bi bi-check2 text-success me-2"></i>Unlimited Matches</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i>Unlimited Messages</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i>Unlimited App Usage</li>
+                </ul>
+                <button class="w-100 btn btn-lg btn-dark rounded-pill mt-auto">Get Started</button>
+              </div>
+            </div>
+          </div>
+          <div class="col reveal reveal-delay-3">
+            <div class="card h-100 shadow-sm pricing-card border-dark">
+              <div class="card-header text-bg-dark"><h4>👑 Mastiff</h4></div>
+              <div class="card-body d-flex flex-column">
+                <h1>$29<small class="text-body-secondary fw-light">/mo</small></h1>
+                <ul class="list-unstyled mt-3 mb-4 flex-grow-1 text-start mx-auto" style="max-width: 200px;">
+                  <li><i class="bi bi-check2 text-success me-2"></i>Priority Listing</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i>Unlimited Matches & Messages</li>
+                  <li><i class="bi bi-check2 text-success me-2"></i>Unlimited App Usage</li>
+                </ul>
+                <button class="w-100 btn btn-lg btn-dark rounded-pill mt-auto">Contact Us</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAQ 区域 -->
+    <section id="faqs" class="py-5 bg-white">
+      <div class="container">
+        <h2 class="display-5 fw-normal text-center reveal">Frequently Asked Questions</h2>
+        <p class="text-body-secondary text-center mb-5 reveal">Got questions? We've got answers for you and your pup.</p>
+        <div class="row justify-content-center reveal reveal-delay-1">
+          <div class="col-lg-8">
+            <div class="accordion" id="faqAccordion">
+              <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed rounded-4 px-4 py-3 fw-semibold" data-bs-toggle="collapse" data-bs-target="#faq1">
+                    Is TinDog really free?
+                  </button>
+                </h3>
+                <div id="faq1" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-body-secondary">Yes! Our Chihuahua plan gives you 5 matches and 10 messages per day — completely free.</div>
+                </div>
+              </div>
+              <div class="accordion-item border-0 mb-3 rounded-4 shadow-sm">
+                <h3 class="accordion-header">
+                  <button class="accordion-button collapsed rounded-4 px-4 py-3 fw-semibold" data-bs-toggle="collapse" data-bs-target="#faq2">
+                    Can my dog really use the app?
+                  </button>
+                </h3>
+                <div id="faq2" class="accordion-collapse collapse" data-bs-parent="#faqAccordion">
+                  <div class="accordion-body text-body-secondary">We designed it so easy even your dog could swipe right! (But we recommend human help for messaging.)</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About 区域 -->
+    <section id="about" class="py-5 bg-body-tertiary">
+      <div class="container">
+        <div class="row align-items-center g-5">
+          <div class="col-lg-6 reveal">
+            <img src="images/dog-img.jpg" alt="Happy dogs" class="img-fluid rounded-4 shadow-lg">
+          </div>
+          <div class="col-lg-6 reveal reveal-delay-1">
+            <h2 class="display-5 fw-normal">About TinDog</h2>
+            <p class="lead text-body-secondary">We're on a mission to help every dog find their perfect playmate. Founded by dog lovers, TinDog has connected over 2 million tails worldwide.</p>
+            <a href="#pricing" class="btn btn-dark rounded-pill px-4">See Plans</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- 页脚区域 (含姓名标签) -->
+  <footer id="footer" class="gradient-background text-white py-5">
+    <div class="container">
+      <div class="row py-4 align-items-start">
+        <div class="col-md-4 mb-3 reveal">
+          <p class="fw-semibold fs-5">© 2026 TinDog</p>
+          <small class="text-white-50">Made with ❤️ for dogs everywhere</small>
+          <!-- 姓名标签 -->
+          <p class="designer-tag mt-2">Designed by <span>龚玉婷 18</span></p>
+        </div>
+        <nav class="col-md-4 mb-3 reveal reveal-delay-1">
+          <h5 class="text-white">Quick Links</h5>
+          <ul class="nav flex-column">
+            <li class="nav-item"><a href="#title" class="nav-link p-0 text-white">Home</a></li>
+            <li class="nav-item"><a href="#features" class="nav-link p-0 text-white">Features</a></li>
+            <li class="nav-item"><a href="#pricing" class="nav-link p-0 text-white">Pricing</a></li>
+            <li class="nav-item"><a href="#faqs" class="nav-link p-0 text-white">FAQs</a></li>
+            <li class="nav-item"><a href="#about" class="nav-link p-0 text-white">About</a></li>
+          </ul>
+        </nav>
+        <div class="col-md-4 mb-3 reveal reveal-delay-2">
+          <p class="h5 text-white">Follow Us</p>
+          <a href="#" class="text-white me-3 fs-5"><i class="bi bi-instagram"></i></a>
+          <a href="#" class="text-white me-3 fs-5"><i class="bi bi-twitter-x"></i></a>
+          <a href="#" class="text-white fs-5"><i class="bi bi-tiktok"></i></a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Bootstrap JS -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+  <script>
+    // 滚动揭示动画
+    const revealElements = document.querySelectorAll('.reveal');
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.1, rootMargin: '0px 0px -60px 0px' });
+    revealElements.forEach(el => observer.observe(el));
+  </script>
+</body>
+</html>
